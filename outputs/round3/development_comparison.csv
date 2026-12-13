@@ -1,0 +1,60 @@
+name,type,roc_auc,average_precision,log_loss,source
+digit_boost_m20+0.5*digit_boost_multismooth,fixed_logit_blend,0.9464421633017676,0.508175099417529,0.04569463068691142,fixed reused-development blend
+digit_boost_m20+0.5*digit_glm_multismooth,fixed_logit_blend,0.9464318006517494,0.5079302200823878,0.045705847111740916,fixed reused-development blend
+digit_boost_multismooth+0.25*previous_ebm,fixed_logit_blend,0.9464091183939077,0.5085461269264547,0.045676322307050606,fixed reused-development blend
+digit_boost_m20+0.75*digit_boost_multismooth,fixed_logit_blend,0.9463938075056665,0.508841829112262,0.04567118657333955,fixed reused-development blend
+digit_boost_m20+0.25*frequency_ebm12,fixed_logit_blend,0.9463934675874373,0.5060229386449002,0.04579750870453765,fixed reused-development blend
+digit_boost_m20+0.25*digit_glm_multismooth,fixed_logit_blend,0.9463881211592883,0.5068712261805683,0.045761134112219756,fixed reused-development blend
+digit_boost_m20+0.25*digit_boost_multismooth,fixed_logit_blend,0.9463855620606192,0.5068949257749954,0.045758547187931944,fixed reused-development blend
+digit_boost_multismooth+0.25*frequency_ebm12,fixed_logit_blend,0.9463838236216753,0.5087200565456277,0.04567491721469344,fixed reused-development blend
+digit_boost_m20+0.5*digit_boost_multismooth_nospline,fixed_logit_blend,0.9463828718506332,0.5086545027469096,0.04568126144770037,fixed reused-development blend
+digit_boost_m20+0.25*digit_boost_multismooth_nospline,fixed_logit_blend,0.9463751654187783,0.5071997199167235,0.04574636848654114,fixed reused-development blend
+digit_boost_m20+0.75*digit_glm_multismooth,fixed_logit_blend,0.9463576644859456,0.5083311494171578,0.04569709459680632,fixed reused-development blend
+digit_boost_m20+0.25*previous_ebm,fixed_logit_blend,0.9463387941682463,0.5054718263303124,0.045824262734360396,fixed reused-development blend
+digit_boost_multismooth_nospline+0.25*previous_ebm,fixed_logit_blend,0.9463190449191258,0.5091960032852301,0.045656289399195374,fixed reused-development blend
+digit_boost_multismooth_nospline+0.25*frequency_ebm12,fixed_logit_blend,0.9462908899777925,0.5093708314578519,0.04565619304581975,fixed reused-development blend
+digit_glm_multismooth+0.25*frequency_ebm12,fixed_logit_blend,0.9462759092958313,0.5077433475228442,0.04572259941988117,fixed reused-development blend
+digit_glm_multismooth+0.25*previous_ebm,fixed_logit_blend,0.9462715243506736,0.5075293946111179,0.04572971016206199,fixed reused-development blend
+digit_boost_multismooth+0.25*digit_glm_multismooth,fixed_logit_blend,0.9462678386658733,0.508910448745445,0.04568571704832392,fixed reused-development blend
+digit_boost_multismooth+0.5*digit_glm_multismooth,fixed_logit_blend,0.9462637693590715,0.5087131579072268,0.045692471178510566,fixed reused-development blend
+digit_boost_multismooth+0.25*digit_boost_multismooth_nospline,fixed_logit_blend,0.9462478903217899,0.5093350021478169,0.045672013158177475,fixed reused-development blend
+digit_boost_multismooth,single,0.9462473318846991,0.5089811634896119,0.045688959807526255,outputs/round3/experiments/digit_boost_multismooth/metrics.json
+digit_boost_m20+0.75*digit_boost_multismooth_nospline,fixed_logit_blend,0.9462438598627858,0.509387761172513,0.04566760636917504,fixed reused-development blend
+digit_boost_multismooth_nospline+0.75*digit_glm_multismooth,fixed_logit_blend,0.9462385619943837,0.5088689358283464,0.04568629880688771,fixed reused-development blend
+digit_boost_multismooth_nospline+0.5*digit_glm_multismooth,fixed_logit_blend,0.9462362845422475,0.5093587915528222,0.04566490923746522,fixed reused-development blend
+digit_boost_multismooth+0.75*digit_glm_multismooth,fixed_logit_blend,0.9462242125891339,0.5084374346129498,0.045709142602138736,fixed reused-development blend
+digit_boost_m20,single,0.9462168752113563,0.5050112188437503,0.045862377891758996,outputs/round3/experiments/digit_boost_m20/metrics.json
+digit_boost_multismooth+0.5*digit_boost_multismooth_nospline,fixed_logit_blend,0.9462010301658977,0.5094623930900056,0.04566923474782291,fixed reused-development blend
+digit_glm_multismooth,single,0.9461585986589351,0.5080338930428767,0.04573566780543581,outputs/round3/experiments/digit_glm_multismooth/metrics.json
+digit_boost_multismooth_nospline+0.25*digit_glm_multismooth,fixed_logit_blend,0.946148648766767,0.5095053569789285,0.045671527489922974,fixed reused-development blend
+digit_boost_multismooth+0.75*digit_boost_multismooth_nospline,fixed_logit_blend,0.946108324752826,0.5094800161911399,0.04568064588467794,fixed reused-development blend
+digit_boost_multismooth_nospline+0.5*previous_ebm,fixed_logit_blend,0.9460975590569076,0.5064009335238525,0.045795876633480295,fixed reused-development blend
+digit_boost_multismooth+0.5*previous_ebm,fixed_logit_blend,0.9460730023928301,0.5055966385200262,0.04583202570004283,fixed reused-development blend
+digit_boost_m20+0.5*frequency_ebm12,fixed_logit_blend,0.9460284099771246,0.5041986446095807,0.045913291217798115,fixed reused-development blend
+digit_boost_multismooth_nospline+0.5*frequency_ebm12,fixed_logit_blend,0.9460127348907805,0.5066124520933875,0.045804032974129584,fixed reused-development blend
+digit_boost_multismooth+0.5*frequency_ebm12,fixed_logit_blend,0.946000638657793,0.5058929972360933,0.04583829810701708,fixed reused-development blend
+digit_boost_m20+0.5*previous_ebm,fixed_logit_blend,0.945994554121489,0.5034445362547012,0.045941309234027686,fixed reused-development blend
+digit_boost_multismooth_nospline,single,0.9459715368013928,0.5093214201235914,0.04570629559790455,outputs/round3/experiments/digit_boost_multismooth_nospline/metrics.json
+digit_glm_multismooth+0.5*previous_ebm,fixed_logit_blend,0.9459309797006661,0.5048658845818493,0.04588024211758416,fixed reused-development blend
+digit_glm_multismooth+0.5*frequency_ebm12,fixed_logit_blend,0.9458913646590319,0.5052015622959304,0.045878872184449616,fixed reused-development blend
+digit_glm_multismooth_nospline,single,0.9458059189281426,0.5078468562718718,0.045787773284272165,outputs/round3/experiments/digit_glm_multismooth_nospline/metrics.json
+digit_glm_m20,single,0.9457591510357698,0.5039314384451795,0.04595528124822307,outputs/round3/experiments/digit_glm_m20/metrics.json
+digit_boost_multismooth_nospline+0.75*previous_ebm,fixed_logit_blend,0.9452590924727147,0.5008288506846158,0.04612825847440843,fixed reused-development blend
+digit_boost_multismooth+0.75*previous_ebm,fixed_logit_blend,0.9452045355969169,0.5003252085382087,0.0461584896199613,fixed reused-development blend
+digit_boost_m20+0.75*previous_ebm,fixed_logit_blend,0.9451475895815645,0.4991368203936856,0.04621798024038859,fixed reused-development blend
+digit_boost_multismooth_nospline+0.75*frequency_ebm12,fixed_logit_blend,0.9451219160433051,0.5011166493769134,0.04615263004325061,fixed reused-development blend
+digit_glm_multismooth+0.75*previous_ebm,fixed_logit_blend,0.9451115291134136,0.4998456213127219,0.046189225139409575,fixed reused-development blend
+digit_boost_m20+0.75*frequency_ebm12,fixed_logit_blend,0.9450971214364671,0.4998373498642761,0.04621454343779854,fixed reused-development blend
+digit_boost_multismooth+0.75*frequency_ebm12,fixed_logit_blend,0.9450780617357544,0.5005432199320048,0.04618132029226281,fixed reused-development blend
+digit_glm_multismooth+0.75*frequency_ebm12,fixed_logit_blend,0.945009461381113,0.5002153560440137,0.046206269406502846,fixed reused-development blend
+previous_ebm+0.5*frequency_ebm12,fixed_logit_blend,0.9439669661637626,0.49353560370424426,0.0466012681291903,fixed reused-development blend
+previous_ebm+0.25*frequency_ebm12,fixed_logit_blend,0.9439509948629615,0.4932191274568981,0.046610651716957115,fixed reused-development blend
+previous_ebm+0.75*frequency_ebm12,fixed_logit_blend,0.9438393268686711,0.4935365444396992,0.046634455272492235,fixed reused-development blend
+previous_ebm,single,0.9437970993126464,0.4922961399036636,0.04666236936718008,outputs/optimization/experiments/ebm_interactions/metrics.json
+frequency_ebm12,single,0.9435786290107195,0.4926363657465918,0.04671066924962092,outputs/round3/experiments/frequency_ebm12/metrics.json
+ebm_inter64_bag8,single,0.9431278780148076,0.4897242522477956,0.046849417061707095,outputs/round3/experiments/ebm_inter64_bag8/metrics.json
+ebm_smooth_bag8,single,0.9429800281529989,0.48790308259267795,0.04692259631779529,outputs/round3/experiments/ebm_smooth_bag8/metrics.json
+neural_spline_residual,single,0.9414487475178686,0.47799760746352565,0.04753978266399708,outputs/round3/neural_spline_residual/metrics.json
+neural_spline_exact_regularized,single,0.9413461941880976,0.47807788239902993,0.04758290034359064,outputs/round3/neural_spline_exact_regularized/metrics.json
+lgb_smooth_extra,single,0.9406509570057826,0.47592713028225425,0.047654430339736494,outputs/round3/experiments/lgb_smooth_extra/metrics.json
+neural_spline_exact_residual,single,0.9398007680986548,0.47946890656705143,0.04803978314679602,outputs/round3/neural_spline_exact_residual/metrics.json

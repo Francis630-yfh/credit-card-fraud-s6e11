@@ -1,0 +1,7 @@
+# Final encodings/residual trees; CPU, Python 3.13.13.
+-r requirements-round3.txt
+tokenizers==0.22.2
+catboost==1.2.8
+# Optional comparison-only packages, not needed for an encoding/LGB final model:
+# xgboost-cpu==3.4.1; torch==2.7.1
+# Official standalone RealMLP was used from pytabkit==1.8.0 (--no-deps).

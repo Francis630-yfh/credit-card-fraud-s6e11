@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "components": [
+    {
+      "name": "digit_boost_m20",
+      "kind": "digit_boost",
+      "base_params": {
+        "smooths": [
+          20
+        ],
+        "splines": 8,
+        "C": 0.01
+      },
+      "boost_params": {},
+      "iterations": 800,
+      "weight": 0.5
+    },
+    {
+      "name": "digit_boost_multismooth",
+      "kind": "digit_boost",
+      "base_params": {
+        "smooths": [
+          5,
+          20,
+          100
+        ],
+        "splines": 8,
+        "C": 0.01,
+        "joint": true,
+        "key_counts": true
+      },
+      "boost_params": {},
+      "iterations": 400,
+      "weight": 0.5
+    }
+  ],
+  "folds": 5,
+  "seed": 42,
+  "aggregation_space": "logit",
+  "test_aggregation": {
+    "cv_mean": 0.5,
+    "full_fit": 0.5
+  },
+  "frozen_at_utc": "2026-11-27T16:01:16.281355+00:00",
+  "frozen_before_cv_training": true,
+  "selection_roc_auc": 0.9464421633017676,
+  "selection_rule": "Fixed equal-weight combination on reused development; +0.000195 vs best single. Recipe and all budgets frozen before new five-fold runs. No public predictions or external data.",
+  "source_references": [
+    {
+      "author": "kabartay",
+      "url": "https://github.com/kabartay/playground-series-s6e11",
+      "commit": "7e7e6be6a4c9d82e51b32d3dbe2f73a0d1a6ce9b",
+      "license": "MIT",
+      "license_path": "outputs/round3/references/kabartay_s6e11/LICENSE"
+    }
+  ],
+  "data_sha256": {
+    "train.csv": "87eaa10b8d17a7e4f657b8da1c66242431338bdd8b6ad45861521ac0c0e9fbd5",
+    "test.csv": "10f516959020357b565abaaa4fd25baae97fc2f536d0805695bb7cc15c1660f0",
+    "sample_submission.csv": "13fc6ed8b73de5329884ec490f2a0b750cf29a7cda772b78cfa0cf486f6f35fa"
+  },
+  "target_public_auc": 0.95,
+  "new_public_score": null,
+  "evaluation_note": "Reused development and previously seen outer. Five-fold OOF after model selection is diagnostic; old three-fold OOF has different training sizes; full-fit branch has no OOF."
+}

@@ -1,0 +1,8 @@
+# Only needed to rerun the unsuccessful comparison candidates.
+-r requirements-optimization.txt
+lightgbm==4.6.0
+catboost==1.2.8
+xgboost-cpu==3.4.1
+# The measured server had torch 2.7.1+cu118, and training used CPU.
+torch==2.7.1
+

@@ -1,0 +1,161 @@
+{
+  "created_at_utc": "2026-11-28T05:59:02.500826+00:00",
+  "method": "credited_public_rank_continuation_alpha_extension",
+  "baseline_user_report": {
+    "round": 6,
+    "public_score": 0.95758,
+    "rank_approximate": 110,
+    "reported_date": "2026-11-28",
+    "evidence": "user message"
+  },
+  "source_reference_135": {
+    "author": "mzishran",
+    "version": 13,
+    "run_id": 375068655,
+    "url": "https://www.kaggle.com/code/mzishran/credit-card-fraud-tuning-step-ag-continuation?scriptVersionId=375068655",
+    "source_reported_public_score": 0.9576,
+    "score_scope": "Source result, not a new submission by this project"
+  },
+  "upstream": [
+    "https://www.kaggle.com/code/goodpjw2008/s6e11-board-model-realmlp-lb-0-95687?scriptVersionId=373761556",
+    "https://www.kaggle.com/code/daoviet/s6e11-on-the-journey-to-your-first-top-100?scriptVersionId=374878420"
+  ],
+  "formula": "U(U(logit(U(AG))+alpha*clip(logit(U(AG))-logit(U(AC)),-cap,cap))-2*zones)",
+  "U": "(average_rank-.5)/N",
+  "clip_quantile": 0.99,
+  "clip_cap": 0.28407398725844896,
+  "zones": [
+    {
+      "name": "zone1",
+      "published": 13.1,
+      "strict": true,
+      "velocity": null,
+      "flags_clear": false
+    },
+    {
+      "name": "zone2",
+      "published": 20.0,
+      "strict": false,
+      "velocity": 4.1,
+      "flags_clear": false
+    },
+    {
+      "name": "zone3",
+      "published": 33.8,
+      "strict": false,
+      "velocity": 4.1,
+      "flags_clear": true
+    },
+    {
+      "name": "zone4",
+      "published": 25.0,
+      "strict": false,
+      "velocity": 6.0,
+      "flags_clear": true
+    }
+  ],
+  "zone_rows": 16730,
+  "input_sha256": {
+    "outputs/round6/public_inputs/neural_pool/goodpjw2008_v50/submission.csv": "5a2c6e7bacb74249d4c1ffce8f17195e2ba7f767cc898eeb54776863b6969f6a",
+    "outputs/round6/public_inputs/neural_pool/goodpjw2008_v50/submission_step_ac.csv": "f3acc736909177529f34d3d314d0077d1eb0f31d392cdf2a0132fb4c377bd484",
+    "outputs/round6/final/submission_round6.csv": "65fe5db529749db97937fe1dafb798f23d4e8b75b506f403553b437811fbaae3",
+    "outputs/round7/public_inputs/mzishran_v13/submission.csv": "d62a32f5c673a90201529dcec6f61964fde4e6d060189f1cea2da1bbabc99221",
+    "data/test.csv": "10f516959020357b565abaaa4fd25baae97fc2f536d0805695bb7cc15c1660f0",
+    "data/sample_submission.csv": "13fc6ed8b73de5329884ec490f2a0b750cf29a7cda772b78cfa0cf486f6f35fa"
+  },
+  "code_sha256": {
+    "scripts/build_round7_continuations.py": "c9348a444d8419509163fd5f7d72c00e74736d2e84549b6454262eb5e1dc3812",
+    "src/fraud_public_v6.py": "6828e249f803faea05824f1e6ab083b3c0033817f0002961a6b1a91c2942fdb5",
+    "src/fraud_rank_v6.py": "eadc165cdc0c4a6c9bac25a9fc4d009c68900cef03083cf5f38cdaad927bfb87"
+  },
+  "independent_reference_checks": {
+    "round6": {
+      "alpha": 1.28,
+      "rank_mismatch_rows": 0
+    },
+    "mzishran_v13": {
+      "alpha": 1.35,
+      "rank_mismatch_rows": 0
+    }
+  },
+  "selection": "Two fixed alpha values 1.65/2.05; try A first, then use actual feedback to decide B. No best candidate is known locally.",
+  "source_history_caution": "Published scores influenced this exploratory extension; it has no independent CV and may overfit the public leaderboard.",
+  "random_seed": null,
+  "deterministic": true,
+  "new_model_training": false,
+  "external_predictions_used": true,
+  "paired_oof_for_full_chain_available": false,
+  "new_cv_score": null,
+  "new_public_score": null,
+  "automatic_submission_performed": false,
+  "candidates": [
+    {
+      "name": "A",
+      "alpha": 1.65,
+      "new_public_score": null,
+      "new_cv_score": null,
+      "rank_changes_vs_baseline": {
+        "rows": 290306,
+        "mean_absolute_places": 938.1447743879673,
+        "p99_absolute_places": 5506.0,
+        "max_absolute_places": 9310.0,
+        "spearman": 0.9998563378777288
+      },
+      "validation": {
+        "passed": true,
+        "rows": 299984,
+        "rank_encoded": true,
+        "id_order_exact": true,
+        "ordering_and_ties_exact": true,
+        "nulls": 0,
+        "probabilities_in_0_1": true,
+        "encoding": "ASCII",
+        "newlines": "CRLF",
+        "decimal_places": 15,
+        "csv": "outputs/round7/final/submission_round7_a165.csv",
+        "csv_bytes": 7799597,
+        "csv_sha256": "0b9485dc6402cafd60634334bccd61619e437f40c7f960241abbb3eb11fae0e1",
+        "sha_file": "outputs/round7/final/submission_round7_a165.sha256",
+        "zip": "outputs/round7/final/submission_round7_a165.zip",
+        "zip_bytes": 3119907,
+        "zip_sha256": "cd5438875eaa4f3d45521b7c28431ebaf7f15c6fe6a023d661e770e8f5f35feb",
+        "zip_crc_passed": true,
+        "zip_decompressed_bytes_exact": true
+      }
+    },
+    {
+      "name": "B",
+      "alpha": 2.05,
+      "new_public_score": null,
+      "new_cv_score": null,
+      "rank_changes_vs_baseline": {
+        "rows": 294197,
+        "mean_absolute_places": 1952.6694423702597,
+        "p99_absolute_places": 11625.169999999984,
+        "max_absolute_places": 18692.0,
+        "spearman": 0.9993763681435488
+      },
+      "validation": {
+        "passed": true,
+        "rows": 299984,
+        "rank_encoded": true,
+        "id_order_exact": true,
+        "ordering_and_ties_exact": true,
+        "nulls": 0,
+        "probabilities_in_0_1": true,
+        "encoding": "ASCII",
+        "newlines": "CRLF",
+        "decimal_places": 15,
+        "csv": "outputs/round7/final/submission_round7_b205.csv",
+        "csv_bytes": 7799597,
+        "csv_sha256": "6562c830442fb046201a42934879c8c9253ab186de264abf138ec16e7a5696de",
+        "sha_file": "outputs/round7/final/submission_round7_b205.sha256",
+        "zip": "outputs/round7/final/submission_round7_b205.zip",
+        "zip_bytes": 3120009,
+        "zip_sha256": "f3115d641ee7137f16d029dfac1a77f538396f2a886097ad82f4294cafb75ef6",
+        "zip_crc_passed": true,
+        "zip_decompressed_bytes_exact": true
+      }
+    }
+  ]
+}

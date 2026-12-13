@@ -1,0 +1,117 @@
+{
+  "frozen_at_utc": "2026-11-28T02:31:16.080372+00:00",
+  "target_public": 0.956,
+  "baseline_public": 0.95131,
+  "public_source": "User report; new submission unscored",
+  "folds": 5,
+  "seed": 42,
+  "components": [
+    {
+      "name": "round3_anchor",
+      "kind": "reference",
+      "weight": 0.5,
+      "oof_path": "outputs/round3/oof_round3.csv",
+      "submission_path": "outputs/round3/submission_round3.csv",
+      "recipe_path": "outputs/round3/final_recipe.json"
+    },
+    {
+      "name": "lgb_enc_scalecv3",
+      "weight": 0.25,
+      "base_class": "fraud_encoding_v4.EncodingV4GLM",
+      "base_params": {
+        "mode": "scale",
+        "smooths": [
+          5,
+          20,
+          100
+        ],
+        "C": 0.01,
+        "splines": 8,
+        "key_counts": true,
+        "te_cv": 3
+      },
+      "iterations": 800,
+      "kind": "digit_boost",
+      "boost_params": {}
+    },
+    {
+      "name": "cat_offset_d2_long",
+      "weight": 0.25,
+      "base_class": "fraud_digit.DigitGLM",
+      "base_params": {
+        "smooths": [
+          5,
+          20,
+          100
+        ],
+        "splines": 8,
+        "C": 0.01,
+        "joint": true,
+        "key_counts": true
+      },
+      "iterations": 3200,
+      "kind": "offset_catboost",
+      "boost_params": {
+        "depth": 2,
+        "l2_leaf_reg": 15
+      }
+    }
+  ],
+  "aggregation_space": "logit",
+  "test_aggregation": {
+    "cv_mean": 0.5,
+    "full_fit": 0.5
+  },
+  "selection": {
+    "names": [
+      "lgb_enc_scalecv3",
+      "cat_offset_d2_long"
+    ],
+    "anchor_weight": 0.5,
+    "each_candidate_weight": 0.25,
+    "roc_auc": 0.9466121321283523,
+    "average_precision": 0.5090916357808709,
+    "log_loss": 0.04562891613173893,
+    "rows": 111994,
+    "positive_rate": 0.016697323070878796
+  },
+  "additional_subset_blends_evaluated": 7,
+  "input_sha256": {
+    "data/train.csv": "87eaa10b8d17a7e4f657b8da1c66242431338bdd8b6ad45861521ac0c0e9fbd5",
+    "data/test.csv": "10f516959020357b565abaaa4fd25baae97fc2f536d0805695bb7cc15c1660f0",
+    "data/sample_submission.csv": "13fc6ed8b73de5329884ec490f2a0b750cf29a7cda772b78cfa0cf486f6f35fa",
+    "src/fraud_pipeline.py": "a5f821968eab2f4dcaca16c3dfdb39bead3968db48ebafb2abb3d4e440e78333",
+    "src/fraud_digit.py": "611e2ded31923630bb0a62050ad881ab36662c631f6470c3c7c51b8104a7f4ae",
+    "src/fraud_digit_boost.py": "6d082b277e2536bb46eb8434d42c134760f04f0d7b22133ddee2051e95df8ea6",
+    "src/fraud_encoding_v4.py": "2b12715d63fe31b4baa06c5b6b85e820afbc985f5b090af8894c026ec8e03eba",
+    "src/fraud_offset_v4.py": "e97dbecbfa3852215fa0e32d030acb39aca7e37b64edf9a34532b015b4c48b07",
+    "scripts/cross_validate_round4.py": "fb6ddf2495ae568b65cbc5de805505ce50446db47f68165e7475c01b9cef743e",
+    "scripts/aggregate_round4.py": "70fd663773a4310cb21b81299d89194267d1d77dea1854f806d86788d57274c5",
+    "scripts/freeze_round4.py": "2388e63d6d6e46634b088f2aeecb468a9bb27259a09574b8846da30dbf721ab8",
+    "outputs/round3/oof_round3.csv": "a5bedb0219e666e26851801d04672b2e35044c6935184b35cd7b5854994a2e58",
+    "outputs/round3/submission_round3.csv": "c8214daa7a87819ca2a346b8016f1e98c5aa97d787c73de9ed813a9498380d30",
+    "outputs/round3/final_recipe.json": "28f9327ecb3bc861ca26883eb8b335275b5b2565dc2d143d85b8c274f769d3fe",
+    "outputs/round4/references/gpt2_tokenizer/tokenizer.json": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6"
+  },
+  "source_references": [
+    {
+      "author": "kabartay",
+      "url": "https://github.com/kabartay/playground-series-s6e11",
+      "commit": "7e7e6be6a4c9d82e51b32d3dbe2f73a0d1a6ce9b",
+      "license_path": "outputs/round3/references/kabartay_s6e11/LICENSE"
+    },
+    {
+      "author": "Rafael Augusto Belo Silva",
+      "url": "https://github.com/rafaelbsdev/kaggle-slayer",
+      "commit": "4fe70b24866500b40b3633aaa23abbb3d621d49e",
+      "license_path": "outputs/round4/references/slayer_source/LICENSE"
+    },
+    {
+      "author": "OpenAI",
+      "url": "https://huggingface.co/openai-community/gpt2",
+      "license_path": "outputs/round4/references/gpt2_tokenizer/LICENSE",
+      "use": "Tokenizer vocabulary only"
+    }
+  ],
+  "validation_note": "Fixed same five folds as round 3; post-selection OOF diagnostic. Do not tune blend weights using new OOF. Reference predictions reconstructed independently to 1.11e-16."
+}

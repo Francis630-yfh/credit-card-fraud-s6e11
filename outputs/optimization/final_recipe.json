@@ -1,0 +1,33 @@
+{
+  "candidate": "ebm_interactions",
+  "kind": "ebm",
+  "params": {
+    "interactions": 12,
+    "outer_bags": 4,
+    "max_bins": 256,
+    "max_interaction_bins": 32,
+    "max_rounds": 4000,
+    "learning_rate": 0.03,
+    "min_samples_leaf": 20,
+    "reg_lambda": 5.0
+  },
+  "selected_from_development_only": true,
+  "selection_roc_auc": 0.9437970993126464,
+  "frozen_at_utc": "2026-11-27T14:20:41.031033+00:00",
+  "reason": "Best EBM configuration on existing fixed development selection; do not change from CV results.",
+  "recipe_version": 1,
+  "model_family": "ExplainableBoostingClassifier",
+  "folds": 3,
+  "seed": 42,
+  "test_aggregation": {
+    "cv_mean": 0.5,
+    "full_fit": 0.5
+  },
+  "baseline_public_score": 0.94763,
+  "baseline_public_score_source": "user reported, applies only to old submission",
+  "optimized_public_score": null,
+  "target_public_score": 0.96,
+  "frozen_recipe_at_utc": "2026-11-27T15:33:01.730719+00:00",
+  "selection_rule": "Best family on fixed development selection; blend improvements below 0.0001 rejected; no CV scores used to choose aggregation.",
+  "evaluation_note": "Development was reused for optimization and previous outer results were already seen. New OOF is a post-selection diagnostic, not an untouched external test."
+}

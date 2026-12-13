@@ -1,0 +1,161 @@
+{
+  "created_at_utc": "2026-11-30T03:59:20.275133+00:00",
+  "method": "two_fixed_conditional_agreement_and_prior_successful_increment_trials",
+  "user_measured_baseline": {
+    "s032_public": 0.95799,
+    "s064_public": 0.95799,
+    "date_asia_shanghai": "2026-11-30",
+    "precision": "five-decimal display"
+  },
+  "source_agreement_reference": {
+    "author": "areebbb",
+    "version": 34,
+    "run_id": 375927806,
+    "extra_strength": 0.19,
+    "public_score": null,
+    "rank_mismatch_rows": 0,
+    "url": "https://www.kaggle.com/code/areebbb/s6e11-the-small-rank-shift-that-hit-0-95799?scriptVersionId=375927806",
+    "note": "Published unscored probe used to check formula, not a claimed scored winner."
+  },
+  "component_provenance": {
+    "xgb": "cartoonistbeard/ps6e11-eda-xgb-blend-do-not-copy, public run375151627; numerical file pinned",
+    "lm34": "monya1/s6e11-34m-lm-oof-pack; numerical file and fitted model provenance retained",
+    "calibration": "Five source-matched isotonic calibration models; JSON interpolation replay, no training during this build."
+  },
+  "input_sha256": {
+    "data/sample_submission.csv": "13fc6ed8b73de5329884ec490f2a0b750cf29a7cda772b78cfa0cf486f6f35fa",
+    "outputs/round10/public_inputs/areebbb_v34/n32_exact.csv": "0882ebef4117e53c5cb8baff41d939ff7dd1a590dbde9efa740f2d7b278551d7",
+    "outputs/round10/public_inputs/areebbb_v34/n30_lm20.csv": "a932bed25f58a7f39c769f57a922ee56e3bdee30d4bf190bae7528ea46492cbd",
+    "outputs/round10/final/submission_round10_middle_s032.csv": "7e8dd5675c0e398bc7b4d1a05cd5626051b9e11dac6744493cb644be512fd985",
+    "outputs/round10/final/submission_round10_middle_s064.csv": "47ea0c1ef6529ae392e9232d108617e13f6b29d8ebc6bc1326544cc18a572acf",
+    "outputs/round8/final/submission_round8_rate_orth050.csv": "62756d5a8387e228c986e11aa3b7566cb92171baab2251999d9f115cf8c2104c",
+    "outputs/round9/final/submission_round9_rate_w100.csv": "639531e0696e3b79e4a78ad71d7a0b6e4378a15dd7d04fc3841307de62f1c1f4",
+    "outputs/round11/public_inputs/areebbb_v34/n34_agree_middle.csv": "c3be293ccc7e6ba894c4be62b7b023978655d08b251e049b198a43d2428cc013",
+    "outputs/round11/public_inputs/cartoonistbeard_v9/preds.npy": "3d96b67c011f5c9fbc6a199c63d58a7c613e5f79235d236a4e63949abdeecfc5",
+    "outputs/round11/calibration/lm_test_prob.npy": "7b4dea5ccb786f3f9aa82cf4ddc3238798e52c7f7f3d236ee860d35c39367155"
+  },
+  "code_sha256": {
+    "scripts/build_round11.py": "c45047d1e4fcfd32019143c0932207e331c286455d1998bfb16183d618108ad7",
+    "src/fraud_calibration_v11.py": "2995496c97fc09d620078d8e95b97814ad450a0c15b7ba17e6875c34c6dd168c",
+    "src/fraud_public_v6.py": "6828e249f803faea05824f1e6ab083b3c0033817f0002961a6b1a91c2942fdb5"
+  },
+  "calibration_model": {
+    "path": "outputs/round11/calibration/isotonic_models.json",
+    "sha256": "087aa4135d33e006a531b13db4ce716755f27940c31a2b89a26f42b888ca66c4"
+  },
+  "frozen_prefix": {
+    "reference_threshold": 0.105,
+    "rows": 31498,
+    "membership_and_complete_order_preserved": true
+  },
+  "agreement_parameters": {
+    "extra_strength": 0.35,
+    "source_replay_extra": 0.19,
+    "reference_diagnostic": {
+      "frozen_rows": 31498,
+      "active_rows": 268486,
+      "gap_clip_cap": 0.07719767696877214,
+      "confidence_scale": 0.06466072718875474,
+      "agreement_rows": 111158,
+      "nonzero_confidence_rows": 111158
+    },
+    "candidate_diagnostic": {
+      "frozen_rows": 31498,
+      "active_rows": 268486,
+      "gap_clip_cap": 0.07719767696877214,
+      "confidence_scale": 0.06466072718875474,
+      "agreement_rows": 111158,
+      "nonzero_confidence_rows": 111158
+    }
+  },
+  "rate_parameters": {
+    "fixed_weight": 0.5,
+    "clip_quantile": 0.985,
+    "cap": 0.03918148461451547,
+    "projection_beta": -0.8598550057836223,
+    "base": "Submitted s032",
+    "step": "logit(U(rate100[active]))-logit(U(rate050[active]))",
+    "plateau": "logit(U(s064[active]))-logit(U(s032[active]))",
+    "raw": "logit(U(s032[active]))+.50*(clip(step)-beta*plateau)",
+    "orthogonal_dot_before_reranking": -8.001412032943023e-17
+  },
+  "selection_note": "Two fixed different directions. No new Public score, full-chain OOF score or score forecast is available. Component calibration OOF is not full-chain validation.",
+  "new_public_score": null,
+  "new_cv_score": null,
+  "training_labels_read_during_build": false,
+  "external_predictions_used": true,
+  "new_base_model_training_performed": false,
+  "automatic_submission_performed": false,
+  "candidates": [
+    {
+      "name": "submission_round11_agreement035",
+      "new_public_score": null,
+      "new_cv_score": null,
+      "rank_changes_vs_user_s032": {
+        "changed_rows": 199091,
+        "mean_absolute_places": 9.748579924262627,
+        "p99_absolute_places": 97.0,
+        "max_absolute_places": 651.0,
+        "top1pct_mean_absolute_places": 0.5553333333333333,
+        "top5pct_mean_absolute_places": 10.256066666666667
+      },
+      "frozen_rank_mismatch_rows": 0,
+      "validation": {
+        "passed": true,
+        "rows": 299984,
+        "rank_encoded": true,
+        "id_order_exact": true,
+        "ordering_and_ties_exact": true,
+        "nulls": 0,
+        "probabilities_in_0_1": true,
+        "encoding": "ASCII",
+        "newlines": "CRLF",
+        "decimal_places": 15,
+        "csv": "outputs/round11/final/submission_round11_agreement035.csv",
+        "csv_bytes": 7799597,
+        "csv_sha256": "34c2f9ba19860634a926c02b74175e536771890cf57da803eaf41a952276c846",
+        "sha_file": "outputs/round11/final/submission_round11_agreement035.sha256",
+        "zip": "outputs/round11/final/submission_round11_agreement035.zip",
+        "zip_bytes": 3119907,
+        "zip_sha256": "608a841cb0c01a543537701bf556ef340629cc639c5442fdc10c3144c473a7fa",
+        "zip_crc_passed": true,
+        "zip_decompressed_bytes_exact": true
+      }
+    },
+    {
+      "name": "submission_round11_rate_residual050",
+      "new_public_score": null,
+      "new_cv_score": null,
+      "rank_changes_vs_user_s032": {
+        "changed_rows": 261881,
+        "mean_absolute_places": 113.34757520401088,
+        "p99_absolute_places": 1011.0,
+        "max_absolute_places": 1837.0,
+        "top1pct_mean_absolute_places": 2.632,
+        "top5pct_mean_absolute_places": 24.673866666666665
+      },
+      "frozen_rank_mismatch_rows": 0,
+      "validation": {
+        "passed": true,
+        "rows": 299984,
+        "rank_encoded": true,
+        "id_order_exact": true,
+        "ordering_and_ties_exact": true,
+        "nulls": 0,
+        "probabilities_in_0_1": true,
+        "encoding": "ASCII",
+        "newlines": "CRLF",
+        "decimal_places": 15,
+        "csv": "outputs/round11/final/submission_round11_rate_residual050.csv",
+        "csv_bytes": 7799597,
+        "csv_sha256": "0f06883261f237100e7c68adbd0c1f7728de846af38693c28f0b204a99e5961a",
+        "sha_file": "outputs/round11/final/submission_round11_rate_residual050.sha256",
+        "zip": "outputs/round11/final/submission_round11_rate_residual050.zip",
+        "zip_bytes": 3119132,
+        "zip_sha256": "9bf7bb62cf21078fe91721be47a8e70c51984fa15dddfe5d505c270260344526",
+        "zip_crc_passed": true,
+        "zip_decompressed_bytes_exact": true
+      }
+    }
+  ]
+}

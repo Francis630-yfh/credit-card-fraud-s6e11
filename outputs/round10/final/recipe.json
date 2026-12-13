@@ -1,0 +1,223 @@
+{
+  "created_at_utc": "2026-11-30T03:42:02.343470+00:00",
+  "method": "fixed_middle_disagreement_shrink_extension_of_credited_public_frontier",
+  "user_measured_baseline": {
+    "candidate": "Round9 w1.00",
+    "public_score": 0.95777,
+    "reported_date": "2026-11-30",
+    "evidence": "User report in this conversation",
+    "relationship_to_new_source": "Previous own submission; not the new public frontier's baseline score"
+  },
+  "public_source": {
+    "author": "areebbb",
+    "version": 34,
+    "run_id": 375927806,
+    "notebook": "https://www.kaggle.com/code/areebbb/s6e11-the-small-rank-shift-that-hit-0-95799?scriptVersionId=375927806",
+    "source_reported_scored_coefficient": 0.16,
+    "source_reported_public_score": 0.95799,
+    "source_reported_v34_followup_coefficient": 0.32,
+    "source_v34_followup_public_score": null
+  },
+  "public_source_scored_output_sha256": "f161437d63aec7acbcbd87556bc8d6018cbb99456530b64b84fdd0411cf974ff",
+  "source_score_is_not_a_new_submission_score": true,
+  "new_public_score": null,
+  "new_cv_score": null,
+  "input_sha256": {
+    "outputs/round10/public_inputs/areebbb_v34/n32_exact.csv": "0882ebef4117e53c5cb8baff41d939ff7dd1a590dbde9efa740f2d7b278551d7",
+    "outputs/round10/public_inputs/areebbb_v34/n30_lm20.csv": "a932bed25f58a7f39c769f57a922ee56e3bdee30d4bf190bae7528ea46492cbd",
+    "outputs/round10/public_inputs/areebbb_v34/submission.csv": "f161437d63aec7acbcbd87556bc8d6018cbb99456530b64b84fdd0411cf974ff",
+    "data/sample_submission.csv": "13fc6ed8b73de5329884ec490f2a0b750cf29a7cda772b78cfa0cf486f6f35fa"
+  },
+  "code_sha256": {
+    "scripts/build_round10.py": "c729605a120828fd95ea8d5469636c8616a20ae74345660d2c48e0d8833255b4",
+    "scripts/analyze_round10_frontier.py": "4b7c8d88c273c832f14bfd4b5542488e5dac03fa2211fb552f1a26825ab3b5d5",
+    "src/fraud_public_v6.py": "6828e249f803faea05824f1e6ab083b3c0033817f0002961a6b1a91c2942fdb5"
+  },
+  "reference_checks": {
+    "source_scored_s016_winner": {
+      "rank_mismatch_rows": 0,
+      "ranking_and_ties_exact": true,
+      "max_abs_float_difference": 9.977370492297855e-17
+    }
+  },
+  "parameters": {
+    "frozen_reference_threshold": 0.105,
+    "frozen_rows": 31498,
+    "active_rows": 268486,
+    "gap_clip_quantile": 0.985,
+    "gap_clip_cap": 0.07719767696877214,
+    "middle_knots": [
+      0.105,
+      0.3,
+      0.78,
+      0.96,
+      1.0
+    ],
+    "middle_values": [
+      0.0,
+      0.4,
+      1.0,
+      0.3,
+      0.0
+    ],
+    "coefficients": [
+      0.32,
+      0.64
+    ]
+  },
+  "formula": {
+    "U": "(average_rank-.5)/length",
+    "frozen": "reference98<=.105",
+    "active_logit": "logit(U(reference98[active]))",
+    "gap": "active_logit-logit(U(old94[active]))",
+    "clipped": "clip(gap,-quantile(abs(gap),.985),quantile(abs(gap),.985))",
+    "middle": "interp(reference98[active],middle_knots,middle_values)",
+    "raw_active_score": "active_logit-coefficient*middle*clipped",
+    "prediction_frozen": "reference98[frozen]",
+    "prediction_active": "(average_rank(raw_active_score)-.5+nfrozen)/ntotal"
+  },
+  "frozen_prefix": {
+    "reference_threshold": 0.105,
+    "rows": 31498,
+    "membership_ids_original_sample_order_int64le_sha256": "b10eb198f982130794971260ea4f110b5e798144b4034102272731795670749e",
+    "prefix_order_ids_sorted_score_then_id_int64le_sha256": "1c46166051366f0bbf021a8a0a5042a1b25874445a02bd5124b5a7b17b2c6cbc",
+    "raw_values_preserved_before_safe_export": true,
+    "complete_ranking_and_ties_preserved_after_safe_export": true,
+    "probability_scale_changed_by_rank_encoding": true
+  },
+  "safe_export": "average_rank/(N+1), fixed 15 decimals; complete ordering and ties preserved",
+  "selection_note": "Exactly two predeclared extensions (.32 and .64) of the public source's successfully scored .16 middle correction. .32 is also the source author's unscored follow-up. No score forecast or independent matched-OOF improvement is asserted.",
+  "source_provenance": "Numerical public output files from areebbb Notebook version 34/run 375927806. Original source files are retained locally for audit, not required by this numerical reproduction.",
+  "train_labels_read": false,
+  "new_model_training": false,
+  "external_predictions_used": true,
+  "deterministic": true,
+  "random_seed": null,
+  "automatic_submission_performed": false,
+  "candidates": [
+    {
+      "name": "frontier_s032",
+      "coefficient": 0.32,
+      "new_public_score": null,
+      "new_cv_score": null,
+      "rank_changes_vs_source_scored_winner": {
+        "changed_rows": 204881,
+        "mean_absolute_places": 10.121146461144594,
+        "median_absolute_places": 2.0,
+        "p99_absolute_places": 97.0,
+        "max_absolute_places": 653.0,
+        "spearman": 0.9999999624275866,
+        "tails": {
+          "top_01pct": {
+            "baseline_rows": 3000,
+            "mean_absolute_places": 0.5753333333333334,
+            "entered_rows": 1,
+            "exited_rows": 1
+          },
+          "top_05pct": {
+            "baseline_rows": 15000,
+            "mean_absolute_places": 11.066466666666667,
+            "entered_rows": 15,
+            "exited_rows": 15
+          },
+          "top_20pct": {
+            "baseline_rows": 59997,
+            "mean_absolute_places": 32.432304948580764,
+            "entered_rows": 14,
+            "exited_rows": 14
+          }
+        }
+      },
+      "frozen_prefix_check": {
+        "complete_raw_vs_exported_rank_mismatch_rows": 0,
+        "frozen_rank_mismatch_rows_vs_reference": 0,
+        "frozen_prefix_membership_and_order_exact": true,
+        "prefix_order_ids_int64le_sha256": "1c46166051366f0bbf021a8a0a5042a1b25874445a02bd5124b5a7b17b2c6cbc",
+        "probability_scale_changed_but_ordering_preserved": true
+      },
+      "validation": {
+        "passed": true,
+        "rows": 299984,
+        "rank_encoded": true,
+        "id_order_exact": true,
+        "ordering_and_ties_exact": true,
+        "nulls": 0,
+        "probabilities_in_0_1": true,
+        "encoding": "ASCII",
+        "newlines": "CRLF",
+        "decimal_places": 15,
+        "csv": "outputs/round10/final/submission_round10_middle_s032.csv",
+        "csv_bytes": 7799597,
+        "csv_sha256": "7e8dd5675c0e398bc7b4d1a05cd5626051b9e11dac6744493cb644be512fd985",
+        "sha_file": "outputs/round10/final/submission_round10_middle_s032.sha256",
+        "zip": "outputs/round10/final/submission_round10_middle_s032.zip",
+        "zip_bytes": 3118941,
+        "zip_sha256": "562e1748fa1c75ffab6f54bda9789d639bdb5c700f9f8f7fcb2fc204a028656c",
+        "zip_crc_passed": true,
+        "zip_decompressed_bytes_exact": true
+      }
+    },
+    {
+      "name": "frontier_s064",
+      "coefficient": 0.64,
+      "new_public_score": null,
+      "new_cv_score": null,
+      "rank_changes_vs_source_scored_winner": {
+        "changed_rows": 233771,
+        "mean_absolute_places": 30.014587444663714,
+        "median_absolute_places": 5.0,
+        "p99_absolute_places": 290.0,
+        "max_absolute_places": 1978.0,
+        "spearman": 0.9999996652866692,
+        "tails": {
+          "top_01pct": {
+            "baseline_rows": 3000,
+            "mean_absolute_places": 1.625,
+            "entered_rows": 4,
+            "exited_rows": 4
+          },
+          "top_05pct": {
+            "baseline_rows": 15000,
+            "mean_absolute_places": 32.9112,
+            "entered_rows": 47,
+            "exited_rows": 47
+          },
+          "top_20pct": {
+            "baseline_rows": 59997,
+            "mean_absolute_places": 96.85817624214545,
+            "entered_rows": 44,
+            "exited_rows": 44
+          }
+        }
+      },
+      "frozen_prefix_check": {
+        "complete_raw_vs_exported_rank_mismatch_rows": 0,
+        "frozen_rank_mismatch_rows_vs_reference": 0,
+        "frozen_prefix_membership_and_order_exact": true,
+        "prefix_order_ids_int64le_sha256": "1c46166051366f0bbf021a8a0a5042a1b25874445a02bd5124b5a7b17b2c6cbc",
+        "probability_scale_changed_but_ordering_preserved": true
+      },
+      "validation": {
+        "passed": true,
+        "rows": 299984,
+        "rank_encoded": true,
+        "id_order_exact": true,
+        "ordering_and_ties_exact": true,
+        "nulls": 0,
+        "probabilities_in_0_1": true,
+        "encoding": "ASCII",
+        "newlines": "CRLF",
+        "decimal_places": 15,
+        "csv": "outputs/round10/final/submission_round10_middle_s064.csv",
+        "csv_bytes": 7799597,
+        "csv_sha256": "47ea0c1ef6529ae392e9232d108617e13f6b29d8ebc6bc1326544cc18a572acf",
+        "sha_file": "outputs/round10/final/submission_round10_middle_s064.sha256",
+        "zip": "outputs/round10/final/submission_round10_middle_s064.zip",
+        "zip_bytes": 3119669,
+        "zip_sha256": "52ae9cae8abee5b2f129485325e29a369f0bd082a4281a476cf222f73c260785",
+        "zip_crc_passed": true,
+        "zip_decompressed_bytes_exact": true
+      }
+    }
+  ]
+}

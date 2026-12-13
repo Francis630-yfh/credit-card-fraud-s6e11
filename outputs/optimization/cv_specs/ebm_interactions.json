@@ -1,0 +1,18 @@
+{
+  "candidate": "ebm_interactions",
+  "kind": "ebm",
+  "params": {
+    "interactions": 12,
+    "outer_bags": 4,
+    "max_bins": 256,
+    "max_interaction_bins": 32,
+    "max_rounds": 4000,
+    "learning_rate": 0.03,
+    "min_samples_leaf": 20,
+    "reg_lambda": 5.0
+  },
+  "selected_from_development_only": true,
+  "selection_roc_auc": 0.9437970993126464,
+  "frozen_at_utc": "2026-11-27T14:20:41.031033+00:00",
+  "reason": "Best EBM configuration on existing fixed development selection; do not change from CV results."
+}

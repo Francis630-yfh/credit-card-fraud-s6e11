@@ -1,0 +1,347 @@
+{
+  "created_at_utc": "2026-11-28T06:28:04.467047+00:00",
+  "method": "fixed_weight_extension_on_original_round8_raw_orthogonal_direction",
+  "baseline_user_report": {
+    "reported_date": "2026-11-28",
+    "evidence": "User report in this conversation",
+    "round8_rate_orth050": {
+      "public_score": 0.95771,
+      "weight": 0.5,
+      "csv_sha256": "62756d5a8387e228c986e11aa3b7566cb92171baab2251999d9f115cf8c2104c",
+      "rank": 49,
+      "rank_is_snapshot": true,
+      "rank_source": "Official public leaderboard snapshot outputs/round9/references/leaderboard_snapshot.json"
+    },
+    "round8_tail_plus": {
+      "public_score": 0.9576,
+      "csv_sha256": "9b907f3d5b7602ac6f3a20e52b409c00fd2e7c66c1b7d7db68a2f5d56382793b"
+    },
+    "round7_A165_B205": {
+      "public_score": 0.95763,
+      "rank_snapshot_approximate": 73
+    }
+  },
+  "sources": [
+    {
+      "author": "goodpjw2008",
+      "version": 50,
+      "run_id": 373761556,
+      "notebook": "https://www.kaggle.com/code/goodpjw2008/s6e11-board-model-realmlp-lb-0-95687?scriptVersionId=373761556",
+      "pin_dataset": "https://www.kaggle.com/datasets/goodpjw2008/s6e11-board-model-pinned-inputs",
+      "dataset_id": 13470304,
+      "dataset_version_id": 22774486
+    },
+    {
+      "author": "daoviet",
+      "version": 20,
+      "run_id": 374878420,
+      "notebook": "https://www.kaggle.com/code/daoviet/s6e11-on-the-journey-to-your-first-top-100?scriptVersionId=374878420"
+    }
+  ],
+  "input_sha256": {
+    "outputs/round6/public_inputs/neural_pool/goodpjw2008_v50/submission.csv": "5a2c6e7bacb74249d4c1ffce8f17195e2ba7f767cc898eeb54776863b6969f6a",
+    "outputs/round6/public_inputs/neural_pool/goodpjw2008_v50/submission_step_ac.csv": "f3acc736909177529f34d3d314d0077d1eb0f31d392cdf2a0132fb4c377bd484",
+    "outputs/round7/final/submission_round7_a165.csv": "0b9485dc6402cafd60634334bccd61619e437f40c7f960241abbb3eb11fae0e1",
+    "outputs/round7/final/submission_round7_b205.csv": "6562c830442fb046201a42934879c8c9253ab186de264abf138ec16e7a5696de",
+    "outputs/round8/public_inputs/board_pins/board_rate_curve.npy": "7d4e1b0375d550af2890b0cd0fcd6a233ce95d2ab487f5f6ec0ee874dc29dbe2",
+    "outputs/round8/public_inputs/board_pins/board_direction_ag.npy": "5080a51a5974bf4dacc5f9b3b3ec3d7d2e63db12446b421c640778bc79a21005",
+    "data/test.csv": "10f516959020357b565abaaa4fd25baae97fc2f536d0805695bb7cc15c1660f0",
+    "data/sample_submission.csv": "13fc6ed8b73de5329884ec490f2a0b750cf29a7cda772b78cfa0cf486f6f35fa",
+    "outputs/round8/final/submission_round8_rate_orth050.csv": "62756d5a8387e228c986e11aa3b7566cb92171baab2251999d9f115cf8c2104c"
+  },
+  "code_sha256": {
+    "scripts/build_round9.py": "72eabdce07b0b9b97afd95c7c1db3290e7130d7c2c3f520be7266bade03b1948",
+    "scripts/build_round8.py": "6ff4ea0aa7c1fe771b8be171f6b6640a74c5a7184cc895a2db464b7d141078d4",
+    "src/fraud_public_v6.py": "6828e249f803faea05824f1e6ab083b3c0033817f0002961a6b1a91c2942fdb5",
+    "src/fraud_rank_v6.py": "eadc165cdc0c4a6c9bac25a9fc4d009c68900cef03083cf5f38cdaad927bfb87"
+  },
+  "U": "(average_rank-.5)/N",
+  "Zr": "U(U(raw)-2*zone_mask)",
+  "zones": [
+    {
+      "name": "zone1",
+      "published": 13.1,
+      "strict": true,
+      "velocity": null,
+      "flags_clear": false
+    },
+    {
+      "name": "zone2",
+      "published": 20.0,
+      "strict": false,
+      "velocity": 4.1,
+      "flags_clear": false
+    },
+    {
+      "name": "zone3",
+      "published": 33.8,
+      "strict": false,
+      "velocity": 4.1,
+      "flags_clear": true
+    },
+    {
+      "name": "zone4",
+      "published": 25.0,
+      "strict": false,
+      "velocity": 6.0,
+      "flags_clear": true
+    }
+  ],
+  "zone_rows": 16730,
+  "reference_checks": {
+    "public_AG_t050": {
+      "rank_mismatch_rows": 0,
+      "ranking_and_ties_exact": true
+    },
+    "measured_A165": {
+      "rank_mismatch_rows": 0,
+      "ranking_and_ties_exact": true
+    },
+    "measured_B205": {
+      "rank_mismatch_rows": 0,
+      "ranking_and_ties_exact": true
+    },
+    "measured_round8_w050": {
+      "rank_mismatch_rows": 0,
+      "ranking_and_ties_exact": true
+    }
+  },
+  "parameters": {
+    "rate_t": 1.0,
+    "clip_quantile_nonzone": 0.99,
+    "residual_cap": 0.2133427930807628,
+    "beta": -1.467080797006498,
+    "weights": [
+      1.0,
+      1.5
+    ],
+    "original_measured_weight": 0.5
+  },
+  "formula": {
+    "q": "logit(U(AC))",
+    "qc": "clip(q,curve_x_min,curve_x_max)",
+    "prior": "expit(PCHIP(curve_x,curve_y)(qc)+.5*(q-qc))",
+    "rate_t100": "Zr(prior+direction_AG)",
+    "a": "logit(U(A165))",
+    "b": "logit(U(B205))",
+    "r": "logit(U(rate_t100))-a",
+    "d": "b-a",
+    "cap": "quantile(abs(r[nonzone]),.99)",
+    "rclip": "clip(r,-cap,cap)",
+    "beta": "dot(rclip[nonzone],d[nonzone])/dot(d[nonzone],d[nonzone])",
+    "orth": "rclip-beta*d",
+    "prediction": "Zr(a+weight*orth)"
+  },
+  "original_raw_orthogonal_vector": {
+    "reconstructed_from_original_curve_direction_AC_A_B": true,
+    "exported_csv_rank_difference_approximation_used": false,
+    "shape": [
+      299984
+    ],
+    "dtype": "float64",
+    "c_contiguous_float64_bytes_sha256": "82860658056f671c41469f1f736d9f3bc996ad568ef3dabad504088384ee9db1",
+    "dot_with_plateau_direction_nonzone_before_reranking": -7.4495964952348e-14
+  },
+  "selection_note": "Predeclared one-axis extension: w=1.0 and1.5 on the exact original raw orth direction after user measured w=.50 at.95771. No tail direction, zone changes, seed search or local test-label optimization.",
+  "source_model_completeness": "Pinned numerical inputs reproduce the public AG move; the complete 244-score fitting model and uncertainty are unavailable. No Public score forecast is claimed.",
+  "safe_export": "average_rank/(N+1), preserving complete ordering and ties at 15 decimals",
+  "new_public_score": null,
+  "new_cv_score": null,
+  "random_seed": null,
+  "deterministic": true,
+  "external_predictions_used": true,
+  "new_model_training": false,
+  "train_labels_read": false,
+  "automatic_submission_performed": false,
+  "candidates": [
+    {
+      "name": "w100",
+      "weight": 1.0,
+      "rank_changes_vs_measured_w050": {
+        "rows": 291749,
+        "mean_absolute_places": 293.1112592671609,
+        "p99_absolute_places": 2266.1699999999837,
+        "max_absolute_places": 15410.0,
+        "spearman": 0.9999515721625072,
+        "tails": {
+          "top_01pct": {
+            "baseline_rows": 3000,
+            "mean_absolute_places": 5.713333333333333,
+            "entered_rows": 4,
+            "exited_rows": 4
+          },
+          "top_05pct": {
+            "baseline_rows": 15000,
+            "mean_absolute_places": 48.7216,
+            "entered_rows": 68,
+            "exited_rows": 68
+          },
+          "top_20pct": {
+            "baseline_rows": 59997,
+            "mean_absolute_places": 255.40887044352218,
+            "entered_rows": 194,
+            "exited_rows": 194
+          }
+        }
+      },
+      "rank_changes_vs_A165": {
+        "rows": 294504,
+        "mean_absolute_places": 580.7803816203531,
+        "p99_absolute_places": 4472.0,
+        "max_absolute_places": 31501.0,
+        "spearman": 0.9998092561294823,
+        "tails": {
+          "top_01pct": {
+            "baseline_rows": 3000,
+            "mean_absolute_places": 10.608666666666666,
+            "entered_rows": 8,
+            "exited_rows": 8
+          },
+          "top_05pct": {
+            "baseline_rows": 15000,
+            "mean_absolute_places": 100.948,
+            "entered_rows": 137,
+            "exited_rows": 137
+          },
+          "top_20pct": {
+            "baseline_rows": 59997,
+            "mean_absolute_places": 512.0250679200627,
+            "entered_rows": 408,
+            "exited_rows": 408
+          }
+        }
+      },
+      "new_public_score": null,
+      "new_cv_score": null,
+      "validation": {
+        "passed": true,
+        "rows": 299984,
+        "rank_encoded": true,
+        "id_order_exact": true,
+        "ordering_and_ties_exact": true,
+        "nulls": 0,
+        "probabilities_in_0_1": true,
+        "encoding": "ASCII",
+        "newlines": "CRLF",
+        "decimal_places": 15,
+        "csv": "outputs/round9/final/submission_round9_rate_w100.csv",
+        "csv_bytes": 7799597,
+        "csv_sha256": "639531e0696e3b79e4a78ad71d7a0b6e4378a15dd7d04fc3841307de62f1c1f4",
+        "sha_file": "outputs/round9/final/submission_round9_rate_w100.sha256",
+        "zip": "outputs/round9/final/submission_round9_rate_w100.zip",
+        "zip_bytes": 3119434,
+        "zip_sha256": "61ee0cedc2650431ba85eb0f632d1f099ba108375beb11a94dc91b4c5ba19687",
+        "zip_crc_passed": true,
+        "zip_decompressed_bytes_exact": true
+      }
+    },
+    {
+      "name": "w150",
+      "weight": 1.5,
+      "rank_changes_vs_measured_w050": {
+        "rows": 294695,
+        "mean_absolute_places": 588.9780921649154,
+        "p99_absolute_places": 4673.339999999967,
+        "max_absolute_places": 30469.0,
+        "spearman": 0.9998046433599869,
+        "tails": {
+          "top_01pct": {
+            "baseline_rows": 3000,
+            "mean_absolute_places": 11.117666666666667,
+            "entered_rows": 8,
+            "exited_rows": 8
+          },
+          "top_05pct": {
+            "baseline_rows": 15000,
+            "mean_absolute_places": 97.87753333333333,
+            "entered_rows": 123,
+            "exited_rows": 123
+          },
+          "top_20pct": {
+            "baseline_rows": 59997,
+            "mean_absolute_places": 514.9326799673318,
+            "entered_rows": 372,
+            "exited_rows": 372
+          }
+        }
+      },
+      "rank_changes_vs_A165": {
+        "rows": 295671,
+        "mean_absolute_places": 876.0047135847245,
+        "p99_absolute_places": 6886.169999999984,
+        "max_absolute_places": 46474.0,
+        "spearman": 0.9995666353074633,
+        "tails": {
+          "top_01pct": {
+            "baseline_rows": 3000,
+            "mean_absolute_places": 15.958,
+            "entered_rows": 12,
+            "exited_rows": 12
+          },
+          "top_05pct": {
+            "baseline_rows": 15000,
+            "mean_absolute_places": 152.51546666666667,
+            "entered_rows": 191,
+            "exited_rows": 191
+          },
+          "top_20pct": {
+            "baseline_rows": 59997,
+            "mean_absolute_places": 774.7865226594663,
+            "entered_rows": 585,
+            "exited_rows": 585
+          }
+        }
+      },
+      "new_public_score": null,
+      "new_cv_score": null,
+      "rank_changes_vs_w100": {
+        "rows": 291045,
+        "mean_absolute_places": 296.8661928636194,
+        "p99_absolute_places": 2396.0,
+        "max_absolute_places": 15227.0,
+        "spearman": 0.9999505076314739,
+        "tails": {
+          "top_01pct": {
+            "baseline_rows": 3000,
+            "mean_absolute_places": 5.6946666666666665,
+            "entered_rows": 4,
+            "exited_rows": 4
+          },
+          "top_05pct": {
+            "baseline_rows": 15000,
+            "mean_absolute_places": 47.924,
+            "entered_rows": 56,
+            "exited_rows": 56
+          },
+          "top_20pct": {
+            "baseline_rows": 59997,
+            "mean_absolute_places": 257.373602013434,
+            "entered_rows": 178,
+            "exited_rows": 178
+          }
+        }
+      },
+      "validation": {
+        "passed": true,
+        "rows": 299984,
+        "rank_encoded": true,
+        "id_order_exact": true,
+        "ordering_and_ties_exact": true,
+        "nulls": 0,
+        "probabilities_in_0_1": true,
+        "encoding": "ASCII",
+        "newlines": "CRLF",
+        "decimal_places": 15,
+        "csv": "outputs/round9/final/submission_round9_rate_w150.csv",
+        "csv_bytes": 7799597,
+        "csv_sha256": "b94a9ba9ef7e9d4cd2b624dec7ae47083ab7da24ded687ed1931b5813db9a02f",
+        "sha_file": "outputs/round9/final/submission_round9_rate_w150.sha256",
+        "zip": "outputs/round9/final/submission_round9_rate_w150.zip",
+        "zip_bytes": 3119213,
+        "zip_sha256": "ecae2ac7182b0a949c33129f074371e4167ae4a731509ebd14919878a94462e1",
+        "zip_crc_passed": true,
+        "zip_decompressed_bytes_exact": true
+      }
+    }
+  ]
+}

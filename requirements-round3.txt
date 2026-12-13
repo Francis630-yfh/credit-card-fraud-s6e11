@@ -1,0 +1,3 @@
+# Final digit GLM + residual LightGBM, measured on Python 3.13.13 CPU.
+-r requirements-optimization.txt
+lightgbm==4.6.0

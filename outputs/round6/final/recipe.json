@@ -1,0 +1,164 @@
+{
+  "created_at_utc": "2026-11-28T05:40:59.208295+00:00",
+  "method": "credited_public_rank_continuation_reproduction",
+  "sources": [
+    {
+      "author": "goodpjw2008",
+      "notebook_version": 50,
+      "run_id": 373761556,
+      "url": "https://www.kaggle.com/code/goodpjw2008/s6e11-board-model-realmlp-lb-0-95687?scriptVersionId=373761556",
+      "inputs": [
+        "outputs/round6/public_inputs/neural_pool/goodpjw2008_v50/submission.csv",
+        "outputs/round6/public_inputs/neural_pool/goodpjw2008_v50/submission_step_ac.csv"
+      ],
+      "source_code": "outputs/round6/references/rpc/goodpjw2008.extracted.py"
+    },
+    {
+      "author": "daoviet",
+      "notebook_version": 20,
+      "run_id": 374878420,
+      "url": "https://www.kaggle.com/code/daoviet/s6e11-on-the-journey-to-your-first-top-100?scriptVersionId=374878420",
+      "source_code": "outputs/round6/references/rpc/daoviet.extracted.py",
+      "upstream_credits": [
+        "goodpjw2008",
+        "wenimohamed",
+        "areebbb",
+        "malyshevdanil"
+      ]
+    }
+  ],
+  "candidates": [
+    {
+      "name": "main",
+      "filename": "submission_round6.csv",
+      "alpha": 1.28,
+      "source_notebook_best_public_score": 0.95758,
+      "score_evidence": "Official Kaggle notebook bestPublicScore metadata; not our measured score or proof that this exact file earned it"
+    },
+    {
+      "name": "secondary",
+      "filename": "submission_round6_alpha078.csv",
+      "alpha": 0.78,
+      "source_historical_reported_public_score": 0.9574,
+      "score_evidence": "Daoviet v20 source markdown reports the historical v19 alpha=0.78 result; not independently submitted here"
+    }
+  ],
+  "U": "(average_rank(values)-0.5)/N",
+  "L": "logit(U(values))",
+  "gap": "L(AG)-L(AC)",
+  "clip_quantile": 0.99,
+  "cap_nonzone_abs_gap_quantile": 0.28407398725844896,
+  "raw_score": "L(AG)+alpha*clip(gap,-cap,cap)",
+  "zone_enforcement": "r=U(raw_score); r[zones]-=2; result=U(r)",
+  "zones_original_published_edges": [
+    {
+      "name": "zone1",
+      "published": 13.1,
+      "strict": true,
+      "velocity": null,
+      "flags_clear": false
+    },
+    {
+      "name": "zone2",
+      "published": 20.0,
+      "strict": false,
+      "velocity": 4.1,
+      "flags_clear": false
+    },
+    {
+      "name": "zone3",
+      "published": 33.8,
+      "strict": false,
+      "velocity": 4.1,
+      "flags_clear": true
+    },
+    {
+      "name": "zone4",
+      "published": 25.0,
+      "strict": false,
+      "velocity": 6.0,
+      "flags_clear": true
+    }
+  ],
+  "test_zone_rows": 16730,
+  "safe_export": "Average ranks/(N+1), 15 decimal ASCII/CRLF; preserves complete ranking/ties and changes calibration",
+  "primary_independent_reference_comparison": {
+    "reference": "outputs/round6/public_inputs/neural_pool/daoviet_v20/submission.csv",
+    "reference_sha256": "43a87a7ed5c1e752c2fe125c98e3ccdbc4904c59c3848b542de93d708d5bf2c8",
+    "rows": 299984,
+    "rank_mismatch_rows": 0,
+    "ranking_and_ties_exact": true,
+    "max_abs_probability_difference_before_safe_reencoding": 0.0
+  },
+  "input_sha256": {
+    "outputs/round6/public_inputs/neural_pool/goodpjw2008_v50/submission.csv": "5a2c6e7bacb74249d4c1ffce8f17195e2ba7f767cc898eeb54776863b6969f6a",
+    "outputs/round6/public_inputs/neural_pool/goodpjw2008_v50/submission_step_ac.csv": "f3acc736909177529f34d3d314d0077d1eb0f31d392cdf2a0132fb4c377bd484",
+    "outputs/round6/public_inputs/neural_pool/daoviet_v20/submission.csv": "43a87a7ed5c1e752c2fe125c98e3ccdbc4904c59c3848b542de93d708d5bf2c8",
+    "data/test.csv": "10f516959020357b565abaaa4fd25baae97fc2f536d0805695bb7cc15c1660f0",
+    "data/sample_submission.csv": "13fc6ed8b73de5329884ec490f2a0b750cf29a7cda772b78cfa0cf486f6f35fa",
+    "scripts/build_round6.py": "efd28269e2409b5f5444e575b060acda7fbdd6c80b50dc8d97f1b29720249d13",
+    "src/fraud_public_v6.py": "6828e249f803faea05824f1e6ab083b3c0033817f0002961a6b1a91c2942fdb5",
+    "src/fraud_rank_v6.py": "eadc165cdc0c4a6c9bac25a9fc4d009c68900cef03083cf5f38cdaad927bfb87",
+    "outputs/round6/references/rpc/daoviet.extracted.py": "27e5bb752d6fb8ed6657e2613816e6b70290c58fdb162e9eb2b9d8bc89cae8e9",
+    "outputs/round6/references/rpc/goodpjw2008.extracted.py": "d1c9c73f3b7ffabc38a00d1ad391965c8185976aca46a93f5a91847f106c8b9f",
+    "outputs/round6/references/rpc/daoviet.json": "0544d395c873faae1071643ce964f967fe519b33b2acdb63ca48ab20fd3a47ca",
+    "outputs/round6/references/rpc/goodpjw2008.json": "46dcdf061f505d761816aa0b97dfc00673f7d42a22f91862bcd0ec31351c8d7b",
+    "outputs/round6/references/rpc/frontend_daoviet_license.json": "c2bc4dd86e557ac7931e18092c124a6bc98a272966245727d2445b9e3c9f00e2",
+    "outputs/round6/references/rpc/frontend_good_license.json": "a63847d65f9ccccaf88fd0d57b25e89c7e4a39c7d6a5b38d1c9596da8d9b0fee"
+  },
+  "source_provenance": {
+    "outputs/round6/references/rpc/daoviet.extracted.py": {
+      "sha256": "27e5bb752d6fb8ed6657e2613816e6b70290c58fdb162e9eb2b9d8bc89cae8e9",
+      "locally_recomputed": true,
+      "status": "locally_recomputed",
+      "note": "Optional attribution evidence; absent files are not claimed as locally verified."
+    },
+    "outputs/round6/references/rpc/goodpjw2008.extracted.py": {
+      "sha256": "d1c9c73f3b7ffabc38a00d1ad391965c8185976aca46a93f5a91847f106c8b9f",
+      "locally_recomputed": true,
+      "status": "locally_recomputed",
+      "note": "Optional attribution evidence; absent files are not claimed as locally verified."
+    },
+    "outputs/round6/references/rpc/daoviet.json": {
+      "sha256": "0544d395c873faae1071643ce964f967fe519b33b2acdb63ca48ab20fd3a47ca",
+      "locally_recomputed": true,
+      "status": "locally_recomputed",
+      "note": "Optional attribution evidence; absent files are not claimed as locally verified."
+    },
+    "outputs/round6/references/rpc/goodpjw2008.json": {
+      "sha256": "46dcdf061f505d761816aa0b97dfc00673f7d42a22f91862bcd0ec31351c8d7b",
+      "locally_recomputed": true,
+      "status": "locally_recomputed",
+      "note": "Optional attribution evidence; absent files are not claimed as locally verified."
+    },
+    "outputs/round6/references/rpc/frontend_daoviet_license.json": {
+      "sha256": "c2bc4dd86e557ac7931e18092c124a6bc98a272966245727d2445b9e3c9f00e2",
+      "locally_recomputed": true,
+      "status": "locally_recomputed",
+      "note": "Optional attribution evidence; absent files are not claimed as locally verified."
+    },
+    "outputs/round6/references/rpc/frontend_good_license.json": {
+      "sha256": "a63847d65f9ccccaf88fd0d57b25e89c7e4a39c7d6a5b38d1c9596da8d9b0fee",
+      "locally_recomputed": true,
+      "status": "locally_recomputed",
+      "note": "Optional attribution evidence; absent files are not claimed as locally verified."
+    }
+  },
+  "mandatory_pinned_csv_sha256_checks": {
+    "outputs/round6/public_inputs/neural_pool/goodpjw2008_v50/submission.csv": "5a2c6e7bacb74249d4c1ffce8f17195e2ba7f767cc898eeb54776863b6969f6a",
+    "outputs/round6/public_inputs/neural_pool/goodpjw2008_v50/submission_step_ac.csv": "f3acc736909177529f34d3d314d0077d1eb0f31d392cdf2a0132fb4c377bd484",
+    "outputs/round6/public_inputs/neural_pool/daoviet_v20/submission.csv": "43a87a7ed5c1e752c2fe125c98e3ccdbc4904c59c3848b542de93d708d5bf2c8",
+    "data/test.csv": "10f516959020357b565abaaa4fd25baae97fc2f536d0805695bb7cc15c1660f0",
+    "data/sample_submission.csv": "13fc6ed8b73de5329884ec490f2a0b750cf29a7cda772b78cfa0cf486f6f35fa"
+  },
+  "external_predictions_used": true,
+  "new_model_training_performed": false,
+  "train_labels_used_in_this_build": false,
+  "own_model_blended": false,
+  "new_public_score": null,
+  "new_cv_score": null,
+  "automatic_submission_performed": false,
+  "selection_note": "Exactly two published alpha values; no local alpha search, OOF optimization, or submission performed. Source choices and coefficients were informed by public leaderboard feedback; private performance is not established.",
+  "zone_risk_note": "Published shapes were discovered using global training labels. Training regions with no observed fraud do not establish zero unseen/test fraud risk.",
+  "license_status": "Public notebook outputs/source explicitly credited; precise source license evidence retained in references when available, no unsupported license assertion"
+}
