@@ -2,6 +2,12 @@
 
 本项目记录 Kaggle Playground Series S6E11 信用卡欺诈识别任务的 14 轮实验。第 1–5 轮在官方有标签数据上训练和比较模型。第 6–14 轮使用已注明出处的公开预测，重建固定的排序融合、规则与残差变换。第 11 轮还包含公开组件的校准实现。比赛数据与任务说明见 [Kaggle 竞赛页](https://www.kaggle.com/competitions/playground-series-s6e11)。
 
+## 公开榜成绩
+
+截图记录的 ROC-AUC 为 **0.95812**，排名 **第 83 名**。
+
+![FuhanYu 的 Kaggle 公开榜排名截图](assets/public-leaderboard.png)
+
 ## 轮次与代码
 
 | 轮次 | 实验内容 | 代码入口 | 实验记录 |
